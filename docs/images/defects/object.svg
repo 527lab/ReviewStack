@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="340" height="190" role="img" aria-label="物件結構瑕疵示意圖：左為正常，右為瑕疵" font-family="sans-serif">
+<defs><clipPath id="c"><rect x="17" y="21" width="126" height="118"/></clipPath></defs>
+<rect width="340" height="190" fill="#ffffff"/>
+<g><path d="M46 50 H100 L94 122 H52 Z" fill="#bfdbfe" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M99 64 q30 0 25 24 t-28 18" fill="none" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(180 0)"><path d="M46 50 H100 L94 122 H52 Z" fill="#bfdbfe" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M106 58 q28 4 22 24 M112 100 q-22 0 -36 -14" fill="none" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="68" y="50" width="68" height="58" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4"/></g>
+<text x="80" y="176" font-size="14" text-anchor="middle" fill="#15803d">正常</text>
+<text x="260" y="176" font-size="14" text-anchor="middle" fill="#dc2626">object</text>
+</svg>

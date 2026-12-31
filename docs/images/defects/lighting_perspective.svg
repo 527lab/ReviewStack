@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="340" height="190" role="img" aria-label="光影與透視瑕疵示意圖：左為正常，右為瑕疵" font-family="sans-serif">
+<defs><clipPath id="c"><rect x="17" y="21" width="126" height="118"/></clipPath></defs>
+<rect width="340" height="190" fill="#ffffff"/>
+<g><circle cx="26" cy="28" r="11" fill="#facc15"/><path d="M12 116 H148" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="98" cy="122" rx="32" ry="7" fill="#64748b" opacity="0.7"/><circle cx="80" cy="88" r="28" fill="#fca5a5" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="70" cy="76" rx="8" ry="5" fill="#fff"/></g>
+<g transform="translate(180 0)"><circle cx="26" cy="28" r="11" fill="#facc15"/><path d="M12 116 H148" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="40" cy="122" rx="32" ry="7" fill="#64748b" opacity="0.7"/><circle cx="80" cy="88" r="28" fill="#fca5a5" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="70" cy="76" rx="8" ry="5" fill="#fff"/><rect x="4" y="108" width="74" height="24" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4"/></g>
+<text x="80" y="176" font-size="14" text-anchor="middle" fill="#15803d">正常</text>
+<text x="260" y="176" font-size="14" text-anchor="middle" fill="#dc2626">lighting_perspective</text>
+</svg>
